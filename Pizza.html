@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pizza Ordering Form </title>
+<style>
+    body { 
+        font-family: 'Times New Roman', Times, serif;
+    }
+    .center-legend{
+        display: block;
+        text-align: center;
+    }
+    .container {
+        width: 90%;
+        max-width: 800px;
+        margin: 50px auto;
+        border-radius:10px;
+        padding: 20px;
+        background-color: #e6e6e6;
+    }
+
+</style>
+</head>
+<Body>
+    <div class="container">
+<Form>
+<fieldset>
+         <legend class="center-legend">PIZZA ORDER FORM</legend> 
+         <p>
+<fieldset>
+         <legend > Delivery Address </legend>
+<P>  
+Full Name:
+<input type  = "text" name = " Full Name" placeholder = "FullName"> 
+Street Address:
+<input type ="text"  name = "Address"  placeholder="Address">
+<br> 
+<br>
+Phone:
+<input type = "text" name = "Phone" placeholder="Phone"> 
+Email:
+<input type = "Email" name = "Email" placeholder="Email">
+<br>
+<br>
+Password:
+<input type = "Password" name = "Password" placeholder="Password">
+</fieldset>
+<fieldset>
+        <legend> Payment Information </legend>
+<p>
+Card type:
+<select>
+        <option> Visa </option>
+        <option> MasterCard </option>
+        <option> Discover </option>
+        </select>
+Card Number:
+<input type = "text" name = "Card Number" placeholder="Card number">
+<br>
+<br>
+Name on Card:
+<input type = "text" name ="Name on Card" placeholder="name">
+<br>  
+<br> 
+</fieldset>
+<fieldset>
+          <legend> Customize  your Pizza </legend>
+pizza size:
+<select>
+        <option> large </option>
+        <option> small </option>
+        <option> medium</option>
+        </select>
+ Quantity:
+<input type ="number"name = "Quantity" value="Quantity">
+<br>
+<br>
+Spices:
+<input type ="checkbox" > Black paper
+<input type ="checkbox" > Bell pappers
+<input type ="checkbox" > Mayonaise
+<br>
+<br>
+Other requirements:
+<textarea name ="Other requirements" rows="5" cols="30"placeholder ="any other 
+requirement"></textarea>
+Meat:
+<input type ="radio" name = "Meat"> Fish
+<input type ="radio" name = "Meat"> Cow
+<input type ="radio" name = "Meat"> Chicken
+<br>
+<br>
+</textarea>
+</fieldset>
+<br>
+<input type ="submit" value ="Clear order">
+<input type ="submit" value ="place order">
+</fieldset>
+</form>
+    </div>
+</body>
+</html>
